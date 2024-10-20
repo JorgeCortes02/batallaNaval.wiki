@@ -8,6 +8,8 @@ A nivell de colors, la intenció ha estat representar elements naturals d'aquell
 També destaquem l'ús dels tons grocs/daurats que fan referència a l'opulència de les joies o dels mateixos sarcòfags.  
 Per al fons d'alguns contenidors hem fet servir negres amb una opacitat reduïda.  
 
+## Colors:
+
 Els colors utilitzats han estat:  
 1. ![#d4af37](https://placehold.co/30x30/d4af37/FFF) `#d4af37` – Or  
 2. ![#e5c18a](https://placehold.co/30x30/e5c18a/FFF) `#e5c18a` – Daurat clar  
