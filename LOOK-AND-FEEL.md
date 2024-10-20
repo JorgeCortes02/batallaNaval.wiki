@@ -19,7 +19,7 @@ Els colors utilitzats han estat:
 8. ![#e5c18a](https://placehold.co/30x30/f8ce07/FFF) `#f8ce07` – Groc  
 9. ![#e5c18a](https://placehold.co/30x30/37a607/FFF) `#37a607` – Verd  
 10. ![#e5c18a](https://placehold.co/30x30/101fca/FFF) `#101fca` – Blau  
-11. *![#e5c18a](https://placehold.co/30x30/a2201c/FFF) `#a2201c` – Vermell  
+11. ![#e5c18a](https://placehold.co/30x30/a2201c/FFF) `#a2201c` – Vermell  
 
 ## Imatge de fons de pantalla:
 
