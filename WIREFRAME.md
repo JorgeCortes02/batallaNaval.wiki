@@ -17,8 +17,8 @@ La pantalla de joc estarà formada per dos grans elements:  la taula de joc i el
 
 ### Taula de joc
 Situat en la meitat esquerra, contindrà totes les cel·les amb les següents característiques:
-- L’extrem superior contindrà els números de columna
-- L’extrem esquerra tindrà les lletres que corresponen a les files. 
+- L’extrem superior contindrà les lletres de columna
+- L’extrem esquerra tindrà els números que corresponen a les files. 
 - El 10 x 10 interior contindrà tots els botons amb els que els jugadors interactuaran.
 
 ### Taulell informatiu
