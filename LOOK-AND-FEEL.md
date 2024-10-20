@@ -11,15 +11,15 @@ Per al fons d'alguns contenidors hem fet servir negres amb una opacitat reduïda
 Els colors utilitzats han estat:  
 1. ![#d4af37](https://placehold.co/30x30/d4af37/FFF) `#d4af37` – Or  
 2. ![#e5c18a](https://placehold.co/30x30/e5c18a/FFF) `#e5c18a` – Daurat clar  
-3. **rgb(59, 36, 11)** – Marró fosc  
-4. ![#d4af37](https://placehold.co/30x30/000000/FFF) `#000000`– Negre  
-5. **rgb(222, 222, 222)** – Gris clar  
-6. **rgba(0, 0, 0, 0.7)** – Negre semitransparent (70% d'opacitat)  
-7. ![#ffffff](https://placehold.co/30x30/ffffff/FFF) `#ffffff`– Blanc  
-8. **rgb(248, 206, 7)** – Groc  
-9. **rgb(55, 166, 7)** – Verd  
-10. **rgb(16, 31, 202)** – Blau  
-11. **rgb(162, 32, 28)** – Vermell  
+3. ![#e5c18a](https://placehold.co/30x30/3b240b/FFF) `#3b240b` – Marró fosc  
+4. ![#d4af37](https://placehold.co/30x30/000000/FFF) `#000000` – Negre
+5. rgba(0, 0, 0, 0.7) – Negre semitransparent (70% d'opacitat)   
+6. ![#e5c18a](https://placehold.co/30x30/dedede/FFF) `#dedede` – Gris clar    
+7. ![#ffffff](https://placehold.co/30x30/ffffff/FFF) `#ffffff` – Blanc  
+8. ![#e5c18a](https://placehold.co/30x30/f8ce07/FFF) `#f8ce07` – Groc  
+9. ![#e5c18a](https://placehold.co/30x30/37a607/FFF) `#37a607` – Verd  
+10. ![#e5c18a](https://placehold.co/30x30/101fca/FFF) `#101fca` – Blau  
+11. *![#e5c18a](https://placehold.co/30x30/a2201c/FFF) `#a2201c` – Vermell  
 
 ## Imatge de fons de pantalla:
 
