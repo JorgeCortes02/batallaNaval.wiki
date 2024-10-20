@@ -8,7 +8,7 @@ A nivell de colors, la intenció ha estat representar elements naturals d'aquell
 També destaquem l'ús dels tons grocs/daurats que fan referència a l'opulència de les joies o dels mateixos sarcòfags.  
 Per al fons d'alguns contenidors hem fet servir negres amb una opacitat reduïda.  
 
-## Colors:
+## Colors
 
 Els colors utilitzats han estat:  
 1. ![#d4af37](https://placehold.co/30x30/d4af37/FFF) `#d4af37` – Or  
@@ -23,7 +23,7 @@ Els colors utilitzats han estat:
 10. ![#e5c18a](https://placehold.co/30x30/101fca/FFF) `#101fca` – Blau  
 11. ![#e5c18a](https://placehold.co/30x30/a2201c/FFF) `#a2201c` – Vermell  
 
-## Imatge de fons de pantalla:
+## Imatge de fons de pantalla
 
 -Per al fons de pantalla hem utilitzat una imatge amb escultures egípcies.
 
