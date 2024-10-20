@@ -1,4 +1,3 @@
-# Wireframe
 El diferents elements del projecte es distribuiran tal i com s’especifica en aquest Wireframe. Tot i que la distribució por canviar de pantalla a pantalla, sempre es compartiran la següent característica:
 - El fons de pantalla sempre serà la imatge de les esfinx.
 - Les notificacions ocuparan el terç dret de la pantalla. 
